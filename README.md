@@ -6,17 +6,6 @@ All computation and plotting are contained in `hil_sim.py`, while the Jupyter no
 
 ---
 
-## 📦 Repository Structure
-
-```
-
-.
-├── hil_sim.py                 # Core simulation and plotting library
-├── run_simulations.ipynb      # Example notebook that runs experiments
-├── figures/                   # Output figures (auto-created)
-├── requirements.txt           # Dependencies
-└── README.md
-
 ````
 
 ---
