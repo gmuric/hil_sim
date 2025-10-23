@@ -1,16 +1,10 @@
-```markdown
 # Human-in-the-Loop Simulation Framework
 
 A lightweight framework for running **Monte Carlo simulations** of human-in-the-loop classification systems with dual-threshold decision boundaries.  
 All computation and plotting are contained in `hil_sim.py`, while the Jupyter notebook only orchestrates and visualizes results.
 
----
 
-````
-
----
-
-## ⚙️ Installation
+## Installation
 
 ```bash
 pip install -r requirements.txt
@@ -34,7 +28,7 @@ jupyter notebook
 
 ---
 
-## 🚀 Running Simulations
+## Running Simulations
 
 Open **`run_simulations.ipynb`** and execute all cells.
 The notebook will:
@@ -59,7 +53,7 @@ res_mix = hs.sweep_thresholds(cfg)
 
 ---
 
-## 📈 Generating Plots
+## Generating Plots
 
 Example (save figure automatically):
 
@@ -76,7 +70,7 @@ frontier = hs.plot_workload_vs_accuracy_pub(
 All plotting functions automatically create the output folder if it does not exist.
 
 
-## 🧪 Using Empirical Data
+## Using Empirical Data
 
 To use your own probability data instead of synthetic ones:
 
@@ -94,7 +88,7 @@ Make sure your CSV file contains a numeric column with probabilities between 0 a
 
 ---
 
-## 🧩 Reproducibility
+## Reproducibility
 
 * Control randomness with `cfg.rng_seed`
 * Increase `mc_trials` for more accurate averages
@@ -102,7 +96,7 @@ Make sure your CSV file contains a numeric column with probabilities between 0 a
 
 ---
 
-## 📜 License
+## License
 
 MIT License © 2025
 Free to use, modify, and distribute with attribution.
